@@ -24,4 +24,4 @@ https://github.com/banditto9/coturn-addon
 - Coturn TURN server full config file with comments: https://github.com/coturn/coturn/blob/master/examples/etc/turnserver.conf
 - `turnutils_uclient` for testing: https://github.com/coturn/coturn/wiki/turnutils_uclient
 - Trickle ICE: https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/
-- Coturn package included in Alpine: https://pkgs.alpinelinux.org/package/edge/community/x86_64/coturn
+- Coturn package included in Alpine 3.24: https://pkgs.alpinelinux.org/package/v3.24/community/x86_64/coturn
