@@ -1,7 +1,6 @@
-# Coturn TURN Server — Home Assistant Add-on Repository
+# Coturn TURN/SUN server app (add-on) for Home Assistant
 
-This repository contains a Home Assistant add-on for running a 
-[Coturn](https://github.com/coturn/coturn) TURN/STUN server.
+This repository contains a Home Assistant app (former add-on) for running a [Coturn](https://github.com/coturn/coturn) TURN/STUN server.
 
 **Please note that Home Assistant always installs whatever is on the main branch. "Releases" are for a history of tagged, known-working states.**
 
