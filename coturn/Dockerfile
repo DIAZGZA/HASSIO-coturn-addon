@@ -1,11 +1,4 @@
-# Utiliza el argumento BUILD_FROM que Home Assistant proporciona.
-# Si no se proporciona, usa una imagen base por defecto (buena práctica).
-ARG BUILD_FROM=ghcr.io/home-assistant/amd64-base:latest
-FROM $BUILD_FROM
-
-# A partir de aquí, tu Dockerfile continúa normalmente.
-# Ejemplo: Instalar coturn usando el gestor de paquetes de Alpine (apk)
-RUN apk add --no-cache coturn
+ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24
 FROM $BUILD_FROM
 ARG BUILD_FROM
 ENV BASE_IMAGE=$BUILD_FROM
